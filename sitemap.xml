@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://example.com/crew</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://example.com/crew/cast</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://example.com/tech</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://example.com/tech/ships</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://example.com/tech/robots</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://example.com/tech/places</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://example.com/map</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://example.com/chapter-one</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://example.com/about</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://example.com/press</loc><lastmod>2026-12-16</lastmod></url>
+</urlset>

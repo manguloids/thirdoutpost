@@ -1,0 +1,10 @@
+{
+  "signal": {
+    "name": "The Third Outpost",
+    "short": "the Third Outpost",
+    "log": "Gateway",
+    "transcript": "Past the Oort Cloud, human souls pass through here after death. The Octavians guard it. This is the meaning of the title.",
+    "audio": "/map-app/audio/p-outpost.mp3",
+    "map": "/map-app/#e47"
+  }
+}

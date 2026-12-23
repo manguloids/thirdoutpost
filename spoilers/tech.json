@@ -1,0 +1,11 @@
+{
+  "items": [
+    { "name": "Hibermytes", "text": "The nanobots that keep sleepers alive in nano-sleep, which Candice uses on Ivan, Lola and Sharona.", "icon": "sleep" },
+    { "name": "Plasclouds", "text": "Living plasma globes that take any shape a pair imagines. The crew’s new ships: a school bus, a movie starfighter, a Japanese sailing boat and a rocket-powered Zamboni.", "icon": "bus" },
+    { "name": "Theia’s ship", "text": "A glass-walled vessel over Saturn with an alignment vault, where the Octavians change the crew’s DNA.", "icon": "eye" },
+    { "name": "The powers", "text": "Tom makes olive-green shields. Sharona reads minds and moves objects. Candice invades minds, Sibious throws lightning and Ivan’s punch splits the ground. Lola, Ski and Pike’s powers are never named.", "icon": "power" },
+    { "name": "The Sentinel mother ship", "text": "Moon-sized twin black pyramids with honeycomb halls, where the robots grow their extinct makers in pods.", "icon": "pyramid" },
+    { "name": "The Galileo", "text": "Candice’s promised deep-space ship. It is destroyed on The Rock.", "icon": "fighter" },
+    { "name": "The Moonbeam", "text": "The ship that explodes when an asteroid storm hits where no asteroids should be.", "icon": "rock" }
+  ]
+}

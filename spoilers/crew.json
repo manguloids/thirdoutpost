@@ -1,0 +1,42 @@
+{
+  "crew": {
+    "tom": "Goes from avoiding fights to leading the team, and from fearing Tin Men to trusting an alien. At the Third Outpost he speaks with his father, then wakes with no memory of it. Above Saturn he gains olive-green energy shields, plus out-of-body episodes. His speech, “I’m Major Tom, and I believe in this group,” is the hinge of the story.",
+    "sharona": "Loses her whole family when asteroids destroy Barcelona, then chooses a new life with Tom. Her powers are telepathy and telekinesis. On the last page, at the Technoir diner, she goes into labor with twins.",
+    "candice": "Saves everyone in the asteroid field, then loses them through pride. She is promoted to a future ship, the Galileo, which is destroyed on The Rock. She can invade minds, and she ends the book taking public credit at the head of her own camp.",
+    "sibious": "Brawls with Ivan on the cafeteria ceiling and follows Candice uninvited into the Sentinel mother ship, where they start a firefight and leave. He throws lightning from his hands. His grandmother taught him to lie and cheat.",
+    "ivan": "Candice plays a video of him planning a mutiny. He says it was altered, and she puts him into nano-sleep. He loses a foot in the asteroid storm and gets it back through alien alignment. His power is a ground-splitting punch.",
+    "lola": "Put into nano-sleep after the mutiny video. She is the one who works out that the ship is at Mars. Her power is never clearly shown.",
+    "ski": "Falls for Tom’s brother Shane and sides with Candice. Tom suspects she helped alter the mutiny video. Her power is never clearly shown.",
+    "pike": "Stays on Tom’s side when the crew splits after the runway fight. His power is never clearly shown."
+  },
+  "people": {
+    "Max Flarestrome": "Keeps a secret for most of the voyage: Trevor told him the truth about Wade at the send-off.",
+    "Anna Flarestrome": "Tells Tom by video, on The Rock, that divorce papers are coming.",
+    "Wade Flarestrome": "Did not abandon his team. He died on Mars saving Trevor, after the company DeepDig forced them toward two black pyramids and then blamed him. Tom finds him again at the Third Outpost.",
+    "Shane Flarestrome": "Falls for Ski at the Thunderdrone, which leaves him tied to both camps when the crew splits.",
+    "Trevor Main": "The only survivor of Wade’s mission. He tells Max the truth and asks him to keep quiet until the mission is halfway done.",
+    "Noah Sebas": "Leads the Arcadia survivors and watches the Spacejocks lose, before the school bus arrives: “The funky bunch has arrived!”",
+    "Rosie": "On launch morning, the house robot attacks Tom with a metal rod. He escapes through a window."
+  },
+  "groups": [
+    {
+      "heading": "Aliens and enemies",
+      "people": [
+        { "name": "Theia", "role": "An Octavian and a Xenophile", "text": "A scholar of humans rather than a commander. Translucent and glowing violet to pink, with eight limbs, orange eyes and fiber-optic hair. She shows Tom her home world and the Third Outpost, explains the attack and becomes the crew’s ally. She sounds male to Tom and female to Sharona." },
+        { "name": "The Octavians", "role": "Guardians of souls", "text": "About six feet tall, with color that shows their mood. They call the soul-beings Streamers. Baldness means wisdom, so to them Tom is a deity." },
+        { "name": "The Sentinels", "role": "The enemy", "text": "Robots that overthrew their makers: round, five feet high, with metal scales, pyramid heads, red eyes, claws and glowing back spines. They are behind the asteroids hitting Earth." },
+        { "name": "The Travbores", "role": "The Sentinels’ makers", "text": "Owl-like and red-eyed, extinct, and being regrown in pods on the mother ship to replace humanity." }
+      ]
+    },
+    {
+      "heading": "Also out there",
+      "people": [
+        { "name": "Pleiades", "role": "Mystery ace pilot", "text": "Heard but never seen, flying with a gunner called Spunkblitz. Who is it? The book doesn’t say." },
+        { "name": "Dave", "role": "Tom’s estranged friend", "text": "Seen only in one of Tom’s visions." },
+        { "name": "Sly Artemis", "role": "Noah’s technical assistant", "text": "Never described." }
+      ]
+    }
+  ],
+  "endingHeading": "How it ends",
+  "ending": "Back in Texas, the crew’s grudges explode into a superpowered fight on the runway, and it ends in a split, not a reconciliation: Tom, Sharona, Ivan, Lola and Pike on one side, Candice, Sibious and Ski on the other, with Shane caught between them. Thirty days later Candice is taking public credit. At the Technoir diner, glasses start to float and the windows burst. Sharona’s water has broken. The twins are coming."
+}
